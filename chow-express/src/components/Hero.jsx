@@ -10,21 +10,21 @@ const scrollToSection = (id) => {
   };
 
   return (
-    <section className="relative flex flex-col items-center justify-center text-center px-6 py-8 md:py-20 bg-white">
+    <section className="relative flex flex-col items-center justify-center text-center px-6 py-8 md:py-12 bg-white">
       
       {/* 1. Top Badge */}
-      <div className="bg-fireOrange/10 border border-fireOrange/20 px-6 py-2 rounded-full mb-8">
+      <div className="bg-fireOrange/10 border border-fireOrange/20 px-6 py-2 rounded-full mb-6">
         <span className="text-fireOrange font-black text-xs md:text-sm uppercase tracking-widest">
           Ekiti's Finest Choice
         </span>
       </div>
 
       {/* 2. Main Title */}
-      <h2 className="flex flex-col gap-0 leading-none mb-6">
-        <span className="text-6xl md:text-8xl font-black text-brandCharcoal tracking-tighter uppercase">
+      <h2 className="flex flex-col gap-0 leading-none mb-4">
+        <span className="text-5xl md:text-6xl font-black text-brandCharcoal tracking-tighter uppercase">
           CHOW
         </span>
-        <span className="text-6xl md:text-9xl font-black text-fireOrange tracking-tighter uppercase italic -mt-2">
+        <span className="text-5xl md:text-6xl font-black text-fireOrange tracking-tighter uppercase italic -mt-2">
           EXPRESS
         </span>
       </h2>
@@ -36,7 +36,7 @@ const scrollToSection = (id) => {
       </p>
 
       {/* 4. Action Buttons */}
-      <div className="w-full max-w-sm flex flex-col gap-4">
+      <div className="w-full md:flex-row lg:max-w-[50%] flex flex-col gap-4">
       
 {/* WhatsApp Link */}
   <a 

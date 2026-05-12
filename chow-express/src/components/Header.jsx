@@ -39,7 +39,6 @@ const Header = ({ cartCount }) => {
         <nav className="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-widest text-gray-400">
           <button onClick={() => scrollToSection('menu')} className="hover:text-fireOrange transition-colors">Menu</button>
           <button onClick={() => scrollToSection('about')} className="hover:text-fireOrange transition-colors">Why Us</button>
-          <button onClick={() => scrollToSection('contact')} className="hover:text-fireOrange transition-colors">Find Us</button>
         </nav>
 
         {/* 3. Action Icons */}
@@ -68,7 +67,6 @@ const Header = ({ cartCount }) => {
         <div className="absolute top-full left-0 w-full bg-[#121212] border-b border-white/10 p-6 flex flex-col gap-6 md:hidden animate-in slide-in-from-top duration-300 text-white shadow-2xl">
           <button onClick={() => scrollToSection('menu')} className="text-left text-xl font-bold border-b border-white/5 pb-2">Our Menu</button>
           <button onClick={() => scrollToSection('about')} className="text-left text-xl font-bold border-b border-white/5 pb-2">Why Express?</button>
-          <button onClick={() => scrollToSection('contact')} className="text-left text-xl font-bold border-b border-white/5 pb-2">Contact Us</button>
           <button onClick={() => navigate('/cart')} className="text-left text-xl font-bold border-b border-white/5 pb-2">My Cart ({cartCount})</button>
           
           <a 
